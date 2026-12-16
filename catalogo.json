@@ -27,17 +27,17 @@
       {
         "title": "DANCE",
         "duration": "4:48",
-        "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/DANCE.mp3"
+        "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/dance.mp3"
       },
-       {
+      {
         "title": "BEAT UP CHANEL$",
         "duration": "3:19",
-        "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/BEAT UP CHANEL$.mp3"
+        "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/beat_up_chanels.mp3"
       },
-        {
+      {
         "title": "CANNIBALISM!",
         "duration": "2:48",
-        "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/CANNIBALISM!.mp3"
+        "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/cannibalism.mp3"
       }
     ]
   }
