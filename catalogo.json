@@ -44,18 +44,25 @@
   "duration": "2:40",
   "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/OLDTECHNOLOGY.mp3"
 },
+ {
+  "title": "CRANK",
+  "duration": "2:56",
+  "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/CRANK.mp3"
+}
+        ]
+  },
 {
-    "id": 102,
+    "id": 103,
     "title": "STARFUCKER",
     "artist": "Slayyyter",
     "releaseInfo": "2024 • Lossless",
     "tags": ["Album", "Pop", "Lossless"],
     "accentColor": "#21d2db",
-    "coverUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/WGIA.gif",
+    "coverUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/STARF.gif",
     "tracks": [
 {
   "title": "Lights Out",
-  "duration": "4:48",
+  "duration": "2:12",
   "audioUrl": "https://raw.githubusercontent.com/cawel72-coder/Music-store/main/LightsOut.mp3"
 }
     ]
